@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "hacienda-alborada",
+    "nombre": "Hacienda Alborada",
+    "giro": "salon",
+    "texto": "Hacienda Alborada, en Guanajuato. Bodas, XV años y eventos de empresa en jardín y salón de cantera, hasta 300 invitados, con banquete y coordinadora el día del evento. Abrimos viernes, sábado y domingo de 2 de la tarde a 2 de la mañana.",
+    "ms": 24740,
+    "archivo": "hacienda-alborada.json"
+  },
+  {
+    "slug": "tono",
+    "nombre": "TONO",
+    "giro": "tienda",
+    "texto": "TONO, tienda de ropa en Querétaro. Básicos, sacos, vestidos y denim para hombre y mujer. Abrimos de lunes a sábado de 11 a 9 y domingos de 12 a 7, y se puede pagar con Mercado Pago sin crear cuenta.",
+    "ms": 21684,
+    "archivo": "tono.json"
+  },
+  {
+    "slug": "floreria-sonrie",
+    "nombre": "Florería Sonríe",
+    "giro": "tienda",
+    "texto": "Florería Sonríe, en Cortázar, Guanajuato. Ramos, arreglos para eventos y flores para regalo; escoges tamaño y extras y te pasamos el total por WhatsApp. Abrimos todos los días de 9 a 8 y entregamos a domicilio.",
+    "ms": 22411,
+    "archivo": "floreria-sonrie.json"
+  },
+  {
+    "slug": "barberia-cortazar",
+    "nombre": "Barbería Cortázar",
+    "giro": "clinica",
+    "texto": "Barbería Cortázar, con tres barberos. Corte clásico, fade, barba con toalla caliente y corte para niño. Abrimos de martes a domingo de 10 a 8 y las citas son cada 45 minutos.",
+    "ms": 21949,
+    "archivo": "barberia-cortazar.json"
+  }
+]
