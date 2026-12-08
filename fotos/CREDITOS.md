@@ -113,3 +113,16 @@ Agregado el 2026-12-08 (mismo CDN y licencia Pexels).
 - mariscos/4.jpg · ID 16082424 · https://www.pexels.com/photo/facade-of-fish-tacos-restaurant-16082424/ · Fachada de un local de tacos de pescado en Todos Santos, B.C.S.
 - mariscos/5.jpg · ID 17198860 · https://www.pexels.com/photo/delicious-spicy-shrimps-17198860/ · Camarones enchilados en cazuela
 - mariscos/6.jpg · ID 11653557 · https://www.pexels.com/photo/fried-fish-and-grilled-vegetables-11653557/ · Pescado a la plancha con verduras asadas
+
+## taller (talleres mecánicos; lo usa el diseño 2 cuando el negocio de "servicios" es un taller)
+
+- taller/1.jpg · copia de servicios/4.jpg (ID 7564866) · Manos de mecánico con llave reparando motor
+- taller/2.jpg · copia de servicios/3.jpg (ID 7484795) · Martillos y herramientas ordenados en pared de taller
+- taller/3.jpg · ID 4116169 · https://www.pexels.com/photo/a-man-checking-the-white-car-4116169/ · Dos mecánicos revisando un carro blanco en el elevador (Jose Ricardo Barraza Morachis)
+- taller/4.jpg · ID 15489247 · https://www.pexels.com/photo/mechanics-at-a-car-garage-15489247/ · Mecánico trabajando un amortiguador en la máquina
+- taller/5.jpg · ID 8985667 · https://www.pexels.com/photo/car-on-lift-at-auto-the-repair-shop-8985667/ · Camioneta en el elevador dentro del taller
+- taller/6.jpg · ID 3807133 · https://www.pexels.com/photo/man-in-black-jacket-standing-under-the-vehicle-3807133/ · Mecánico revisando el carro por debajo (Andrea Piacquadio)
+
+## Tarjeta de vista previa (`public/og.jpg`)
+
+Armada el 8-dic-2026 con fotos de esta misma carpeta (restaurante/1, barberia/1, floreria/1, cafe/1, salon/1, mariscos/1 y gimnasio/1), con las mismas licencias de arriba.
