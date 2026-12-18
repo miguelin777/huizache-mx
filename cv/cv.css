@@ -1,0 +1,53 @@
+@font-face{font-family:"Newsreader";font-style:normal;font-weight:200 800;font-display:swap;src:url(fonts/newsreader-latin-standard-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Newsreader";font-style:normal;font-weight:200 800;font-display:swap;src:url(fonts/newsreader-latin-ext-standard-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Newsreader";font-style:italic;font-weight:200 800;font-display:swap;src:url(fonts/newsreader-latin-standard-italic.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Newsreader";font-style:italic;font-weight:200 800;font-display:swap;src:url(fonts/newsreader-latin-ext-standard-italic.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{background:#f5f5f7;color:#111;font-family:"Newsreader",Georgia,"Times New Roman",serif;font-optical-sizing:auto;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid #0071e3;outline-offset:2px;border-radius:2px}
+@media screen{.contacto a{text-decoration:underline;text-decoration-color:#c8c8cc;text-underline-offset:2px}.contacto a:hover{text-decoration-color:#111}}
+.barra{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px max(20px,calc((100vw - 8.5in)/2));background:rgba(245,245,247,.86);-webkit-backdrop-filter:saturate(180%) blur(16px);backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid rgba(0,0,0,.06);font:500 14px/1 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",system-ui,sans-serif;letter-spacing:-.01em}
+.barra__nombre{font-weight:600}
+.barra nav{display:flex;align-items:center;gap:18px}
+.barra nav a{color:#424245}
+.barra nav a:hover{color:#000}
+.barra .barra__pdf{color:#fff;background:#0071e3;padding:8px 14px;border-radius:999px}
+.barra .barra__pdf:hover{color:#fff;background:#0077ed}
+.hoja{width:8.5in;min-height:11in;margin:28px auto 56px;background:#fff;padding:.45in .55in;box-shadow:0 1px 2px rgba(0,0,0,.04),0 12px 40px -12px rgba(0,0,0,.14);border-radius:4px;font-size:9.6pt;line-height:1.23}
+h1{text-align:center;font-size:19pt;font-weight:600;letter-spacing:.06em;text-transform:uppercase;line-height:1.1}
+.contacto{text-align:center;margin-top:4pt;font-size:9.4pt;color:#222}
+.contacto a:hover{text-decoration:underline}
+.punto{color:#888}
+section{margin-top:6.5pt}
+h2{font-size:10.5pt;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border-bottom:.75pt solid #111;padding-bottom:1.2pt;margin-bottom:2.5pt}
+.entrada{margin-top:3.1pt}
+.entrada:first-of-type{margin-top:0}
+.fila{display:flex;justify-content:space-between;align-items:baseline;gap:12pt}
+.org{font-weight:700}
+.lugar,.fecha{flex:none;text-align:right}
+.rol{font-style:italic}
+.fila .fecha{font-style:italic}
+ul{list-style:none;margin-top:1.5pt}
+li{position:relative;padding-left:12pt;margin-top:.9pt}
+.entrada li::before{content:"•";position:absolute;left:3pt;top:0}
+.lista li{display:flex;justify-content:space-between;gap:12pt;padding-left:0}
+.lista .li-txt{flex:1}
+.lista .fecha{font-style:italic}
+@media screen and (max-width:860px){
+  .barra{padding:10px 16px}.barra__nombre{display:none}.barra nav{gap:8px;width:100%;justify-content:space-between}.barra nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}.barra .barra__pdf{padding:0 18px}
+  .hoja{width:auto;min-height:0;margin:0;border-radius:0;box-shadow:none;padding:24px 18px 40px;font-size:15px;line-height:1.4}
+  h1{font-size:24px}.contacto{font-size:13.5px;line-height:1.6}
+  .contacto .punto{display:none}.contacto{display:block}.contacto a{display:block;padding:7px 0}
+  h2{font-size:14px;margin-top:22px}
+  .fila{flex-wrap:wrap;gap:0 10px}.lugar{color:#555}
+  .lista li{flex-direction:column;gap:0;margin-top:8px}.lista .fecha{text-align:left;color:#555}
+}
+@media print{
+  @page{size:Letter;margin:0}
+  body{background:#fff}
+  .barra{display:none}
+  .hoja{margin:0;box-shadow:none;border-radius:0;width:8.5in;min-height:0;padding:.4in .55in .38in}
+  a{text-decoration:none}
+}
